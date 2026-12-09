@@ -5,10 +5,10 @@ This repository contains my job-search toolkit and portfolio evidence from the P
 ## Key Links
 * **GitHub Profile:** https://github.com/lewisntabo12-ctrl
 * **Pinned Repositories:**
-  * **Capstone Project:** https://github.com/lewisntabo12-ctrl/
+  * **Capstone Project:** https://github.com/lewisntabo12-ctrl/plp-capstone-lewis-somoni
   * **Featured Assignment 1:** https://github.com/lewisntabo12-ctrl/<assignment-1-repo>
   * **Featured Assignment 2:** https://github.com/lewisntabo12-ctrl/<assignment-2-repo>
-* **LinkedIn Capstone Post:** <linkedin-capstone-post-url>
+* **LinkedIn Capstone Post:** 
 
 ## Career Pack Contents
 * `cv/Lewis_Ntabo_Somoni_CV.pdf` — Updated CV featuring a **Data Analytics Projects** section with action, tool, and quantified results.
