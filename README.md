@@ -6,8 +6,8 @@ This repository contains my job-search toolkit and portfolio evidence from the P
 * **GitHub Profile:** https://github.com/lewisntabo12-ctrl
 * **Pinned Repositories:**
   * **Capstone Project:** https://github.com/lewisntabo12-ctrl/plp-capstone-lewis-somoni
-  * **Featured Assignment 1:** https://github.com/lewisntabo12-ctrl/plp-da-a1-gikomba-analysis
-  * **Featured Assignment 2:** https://github.com/lewisntabo12-ctrl/<assignment-2-repo>
+  * **Featured Assignment 1:** https://github.com/lewisntabo12-ctrl/plp-da-a1-gikomba-install-analysis
+  * **Featured Assignment 2:** https://github.com/lewisntabo12-ctrl/-plp-da-a7-pesapap-growth-analytics
 * **LinkedIn Capstone Post:** 
 
 ## Career Pack Contents
